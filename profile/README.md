@@ -1,0 +1,34 @@
+# La Papeterie
+
+Une suite de mods **Minecraft 1.20.1** (Forge et Fabric) pour un serveur de jeu de rôle : économie, véhicules, métro, téléphones, personnages, casino et plus encore. Les mods sont conçus pour fonctionner ensemble.
+
+## 🧩 Les mods
+
+| Mod | Rôle |
+|---|---|
+| [Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | euros (pièces et billets), comptes bancaires, boutiques |
+| [Casino](https://github.com/La-Papeterie/LaPapeterie-Casino) | jetons et caisse de change |
+| [Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | addon Immersive Vehicles : radars, carburant et plus |
+| [MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | addon Minecraft Transit Railway |
+| [Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | téléphones, télévisions, cinéma, ordinateur (fusion de MinePhone et CinemaTV) |
+| [PersoManager](https://github.com/La-Papeterie/LaPapeterie-PersoManager) | création et personnalisation du personnage |
+| [Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | durée des journées, saisons et calendrier |
+| [WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | régions protégées |
+| [Accès](https://github.com/La-Papeterie/LaPapeterie-Acces) | le serveur n'accepte que les joueurs lancés depuis le launcher |
+| [ColonyLife](https://github.com/La-Papeterie/LaPapeterie-ColonyLife) | citoyens MineColonies vivants (Forge) |
+| [EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | commandes essentielles |
+| [NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | désactiver des recettes de craft |
+| [Atlas](https://github.com/La-Papeterie/LaPapeterie-Atlas) | découpe l'atlas des blocs en pages GPU |
+| [Electricity](https://github.com/La-Papeterie/LaPapeterie-Electricity) | électricité réaliste (Forge) |
+
+Portages 1.20.1 : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads).
+
+## 🎨 Textures et shader
+
+Les mods livrent leurs textures en **64x64**. Les autres définitions sont des packs de ressources : **Low 32x32, High 128x128, Very High 256x256, Ultra 512x512**, ainsi qu'un pack **Réaliste** (textures redessinées et PBR) et un **shader**. Ils sont dans [LaPapeterie-Packs](https://github.com/La-Papeterie/LaPapeterie-Packs). La carte BlueMap a son propre pack : [BlueMap](https://github.com/La-Papeterie/LaPapeterie-BlueMap).
+
+## 📦 Installation
+
+Chaque dépôt a un onglet **Releases** avec deux jars : `lapapeterie_<mod>-<version>.jar` (Forge) et `lapapeterie_<mod>-fabric-<version>.jar` (Fabric). Prenez celui de votre loader, et lisez le README du mod pour ses dépendances.
+
+Auteur des mods : **Bready** · Maintenance : **Yahiito**
