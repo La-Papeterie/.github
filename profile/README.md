@@ -6,22 +6,22 @@ Une suite de mods **Minecraft 1.20.1** (Forge et Fabric) pour un serveur de jeu 
 
 | Mod | Rôle |
 |---|---|
+| [Accès](https://github.com/La-Papeterie/LaPapeterie-Acces) | le serveur n'accepte que les joueurs lancés depuis le launcher |
+| [Atlas](https://github.com/La-Papeterie/LaPapeterie-Atlas) | découpe l'atlas des blocs en pages GPU |
+| [Casino](https://github.com/La-Papeterie/LaPapeterie-Casino) | jetons de casino et caisse de change |
+| [ColonyLife](https://github.com/La-Papeterie/LaPapeterie-ColonyLife) | citoyens MineColonies vivants (Forge) |
 | [Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | euros (pièces et billets), comptes bancaires, boutiques |
-| [Casino](https://github.com/La-Papeterie/LaPapeterie-Casino) | jetons et caisse de change |
-| [Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | addon Immersive Vehicles : radars, carburant et plus |
+| [Electricity](https://github.com/La-Papeterie/LaPapeterie-Electricity) | électricité réaliste : volts, ampères, câbles (Forge) |
+| [EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | commandes essentielles |
 | [MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | addon Minecraft Transit Railway |
 | [Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | téléphones, télévisions, cinéma, ordinateur (fusion de MinePhone et CinemaTV) |
+| [NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | désactiver des recettes de craft |
 | [PersoManager](https://github.com/La-Papeterie/LaPapeterie-PersoManager) | création et personnalisation du personnage |
 | [Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | durée des journées, saisons et calendrier |
+| [Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | addon Immersive Vehicles : radars, carburant et plus |
 | [WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | régions protégées |
-| [Accès](https://github.com/La-Papeterie/LaPapeterie-Acces) | le serveur n'accepte que les joueurs lancés depuis le launcher |
-| [ColonyLife](https://github.com/La-Papeterie/LaPapeterie-ColonyLife) | citoyens MineColonies vivants (Forge) |
-| [EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | commandes essentielles |
-| [NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | désactiver des recettes de craft |
-| [Atlas](https://github.com/La-Papeterie/LaPapeterie-Atlas) | découpe l'atlas des blocs en pages GPU |
-| [Electricity](https://github.com/La-Papeterie/LaPapeterie-Electricity) | électricité réaliste (Forge) |
 
-Portages 1.20.1 : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads).
+**Portages 1.20.1 de mods existants** (pas des mods de la suite) : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors).
 
 ## 🎨 Textures et shader
 
