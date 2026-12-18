@@ -12,7 +12,6 @@ Une suite de mods **Minecraft 1.20.1** (Forge et Fabric) pour un serveur de jeu 
 | [ColonyLife](https://github.com/La-Papeterie/LaPapeterie-ColonyLife) | citoyens MineColonies vivants (Forge) |
 | [Économie](https://github.com/La-Papeterie/LaPapeterie-Economie) | euros (pièces et billets), comptes bancaires, boutiques |
 | [Electricity](https://github.com/La-Papeterie/LaPapeterie-Electricity) | électricité réaliste : volts, ampères, câbles (Forge) |
-| [EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) | commandes essentielles |
 | [MTR](https://github.com/La-Papeterie/LaPapeterie-MTR) | addon Minecraft Transit Railway |
 | [Multimédia and More](https://github.com/La-Papeterie/LaPapeterie-MultimediaAndMore) | téléphones, télévisions, cinéma, ordinateur (fusion de MinePhone et CinemaTV) |
 | [NoCraft](https://github.com/La-Papeterie/LaPapeterie-NoCraft) | désactiver des recettes de craft |
@@ -20,7 +19,7 @@ Une suite de mods **Minecraft 1.20.1** (Forge et Fabric) pour un serveur de jeu 
 | [Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | durée des journées, saisons et calendrier |
 | [Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | addon Immersive Vehicles : radars, carburant et plus |
 
-**Portages 1.20.1 de mods existants** (pas des mods de la suite, le travail original appartient à leurs auteurs) : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors), [WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) (régions protégées, d'après les flags de WorldGuard).
+**Portages 1.20.1 de mods existants** (pas des mods de la suite, le travail original appartient à leurs auteurs) : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors), [WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) (régions protégées, d'après les flags de WorldGuard), [EssentialsX](https://github.com/La-Papeterie/LaPapeterie-EssentialsX) (commandes essentielles, un plugin à l'origine, porté en mod).
 
 ## 🎨 Textures et shader
 
