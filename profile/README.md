@@ -19,9 +19,8 @@ Une suite de mods **Minecraft 1.20.1** (Forge et Fabric) pour un serveur de jeu 
 | [PersoManager](https://github.com/La-Papeterie/LaPapeterie-PersoManager) | création et personnalisation du personnage |
 | [Temps](https://github.com/La-Papeterie/LaPapeterie-Temps) | durée des journées, saisons et calendrier |
 | [Véhicules](https://github.com/La-Papeterie/LaPapeterie-Vehicules) | addon Immersive Vehicles : radars, carburant et plus |
-| [WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) | régions protégées |
 
-**Portages 1.20.1 de mods existants** (pas des mods de la suite) : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors).
+**Portages 1.20.1 de mods existants** (pas des mods de la suite, le travail original appartient à leurs auteurs) : [ArchitectureCraft](https://github.com/La-Papeterie/LaPapeterie-ArchitectureCraft), [FlenixRoads](https://github.com/La-Papeterie/LaPapeterie-FlenixRoads), [MalisisDoors](https://github.com/La-Papeterie/LaPapeterie-MalisisDoors), [WorldGuard](https://github.com/La-Papeterie/LaPapeterie-WorldGuard) (régions protégées, d'après les flags de WorldGuard).
 
 ## 🎨 Textures et shader
 
